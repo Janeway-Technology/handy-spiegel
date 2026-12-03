@@ -34,7 +34,7 @@ install -m644 "$SC/scrcpy-server" "$SC/LICENSE" "$APPDIR/usr/lib/handy-spiegel/"
 PATH="$T:$PATH" DEPLOY_GTK_VERSION=4 "$T/linuxdeploy" --appdir "$APPDIR" \
   --executable target/release/handy-spiegel \
   --desktop-file data/io.janeway.HandySpiegel.desktop \
-  --icon-file data/io.janeway.HandySpiegel.svg \
+  --icon-file data/preferences-kde-connect.svg \
   --plugin gtk
 
 # Benutzte Symbole (Adwaita, CC-BY-SA) mitliefern – auch Systeme ohne Adwaita-Icons (z. B. KDE) zeigen sie dann

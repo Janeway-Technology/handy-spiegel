@@ -58,6 +58,8 @@ Handyspiele auf dem großen Bildschirm spielen, mit Maus, Tastatur oder Controll
 5. **Im Fenster** oder **Vollbild** drücken: fertig.
 
 > **Ins App-Menü übernehmen:** Repo klonen und `bash install.sh Pfad/zum/AppImage` ausführen.
+>
+> **Janeway Linux:** als Paket `janeway-device-connect` (Menüname „Device Connect“); es nutzt `scrcpy` und `android-tools` des Systems statt der mitgelieferten Kopien.
 
 ## Ohne Kabel spielen
 

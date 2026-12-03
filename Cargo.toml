@@ -1,6 +1,6 @@
 [package]
 name = "handy-spiegel"
-version = "1.0.0"
+version = "1.0.1"
 edition = "2021"
 description = "Android-Handy auf PC oder TV spiegeln – GTK4-Oberfläche für scrcpy"
 license = "MIT"

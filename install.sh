@@ -9,7 +9,7 @@ BIN="$HOME/.local/bin"; APPS="$HOME/.local/share/applications"
 ICONS="$HOME/.local/share/icons/hicolor/scalable/apps"
 mkdir -p "$BIN" "$APPS" "$ICONS"
 install -m755 "$SRC" "$BIN/Handy-Spiegel.AppImage"
-[[ -f $DIR/data/io.janeway.HandySpiegel.svg ]] && install -m644 "$DIR/data/io.janeway.HandySpiegel.svg" "$ICONS/"
+[[ -f $DIR/data/preferences-kde-connect.svg ]] && install -m644 "$DIR/data/preferences-kde-connect.svg" "$ICONS/"
 sed "s|^Exec=.*|Exec=$BIN/Handy-Spiegel.AppImage|" "$DIR/data/io.janeway.HandySpiegel.desktop" > "$APPS/io.janeway.HandySpiegel.desktop"
 # alte Namen (Handy-Bildschirm / handy-screen) aufräumen
 rm -f "$APPS/io.janeway.HandyScreen.desktop" "$APPS/handy-screen.desktop" "$APPS/handy-screen-tv.desktop" \
@@ -18,4 +18,4 @@ OLD="${XDG_CONFIG_HOME:-$HOME/.config}"
 [[ -d $OLD/handy-screen && ! -e $OLD/handy-spiegel ]] && mv "$OLD/handy-screen" "$OLD/handy-spiegel"
 update-desktop-database "$APPS" 2>/dev/null || true
 gtk-update-icon-cache -q "$HOME/.local/share/icons/hicolor" 2>/dev/null || true
-echo "Installiert – im App-Menü: „Handy-Spiegel“"
+echo "Installiert – im App-Menü: „Device Connect“"

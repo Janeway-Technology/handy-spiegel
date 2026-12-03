@@ -1,13 +1,14 @@
 [Desktop Entry]
 Type=Application
-Name=Handy-Spiegel
-Name[en]=Phone Mirror
-GenericName=Handy-Bildschirm spiegeln
+Name=Device Connect
+Name[de]=Device Connect
+GenericName=Phone Screen Mirror
+GenericName[de]=Handy-Bildschirm spiegeln
 Comment=Handy auf PC oder Fernseher anzeigen und Handyspiele spielen
 Comment[en]=Show and control your Android phone on PC or TV
 Exec=handy-spiegel
-Icon=io.janeway.HandySpiegel
+Icon=preferences-kde-connect
 Terminal=false
 Categories=Utility;
-Keywords=Spiegel;scrcpy;Android;Samsung;Handy;Spiegeln;Screen;Mirror;
+Keywords=Device Connect;Handy-Spiegel;Spiegel;scrcpy;Android;Samsung;Handy;Spiegeln;Screen;Mirror;
 StartupWMClass=io.janeway.HandySpiegel

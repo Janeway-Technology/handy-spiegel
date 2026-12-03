@@ -8,6 +8,8 @@ use std::path::PathBuf;
 use std::rc::Rc;
 
 const APP_ID: &str = "io.janeway.HandySpiegel";
+/// Symbol aus dem Icon-Theme, damit es Theme-Wechseln folgt (Fallback: data/preferences-kde-connect.svg).
+const ICON: &str = "preferences-kde-connect";
 const VERSION: &str = env!("CARGO_PKG_VERSION");
 
 const CSS: &str = r#"
@@ -396,7 +398,7 @@ fn build(gapp: &adw::Application) {
     }
     let settings = Settings::load();
     let demo = std::env::var("HANDY_SPIEGEL_DEMO").ok();
-    gtk::Window::set_default_icon_name(APP_ID);
+    gtk::Window::set_default_icon_name(ICON);
 
     let provider = gtk::CssProvider::new();
     provider.load_from_string(CSS);
@@ -564,7 +566,7 @@ fn build(gapp: &adw::Application) {
     let toolbar = adw::ToolbarView::new();
     toolbar.add_top_bar(&header);
     toolbar.set_content(Some(&toasts));
-    let window = adw::ApplicationWindow::builder().application(gapp).title("Handy-Spiegel").default_width(480).default_height(760).content(&toolbar).build();
+    let window = adw::ApplicationWindow::builder().application(gapp).title("Device Connect").default_width(480).default_height(760).content(&toolbar).build();
 
     // ---------------- Einstellungen-Dialog
     let prefs = adw::PreferencesDialog::new();
@@ -585,7 +587,7 @@ fn build(gapp: &adw::Application) {
     let g_about = adw::PreferencesGroup::builder().title("Über").build();
     g_about.add(
         &adw::ActionRow::builder()
-            .title(format!("Handy-Spiegel {VERSION}"))
+            .title(format!("Device Connect {VERSION}"))
             .subtitle("Oberfläche für scrcpy · Bild per H.264, Ton unkomprimiert über USB · Rechtsklick im Handy-Fenster = Zurück, Alt+F = Vollbild")
             .build(),
     );
@@ -1179,7 +1181,7 @@ impl App {
         let mut env: Vec<(&str, &str)> = vec![
             // Vollbild nicht automatisch minimieren, wenn die Bedienung angeklickt wird
             ("SDL_VIDEO_MINIMIZE_ON_FOCUS_LOSS", "0"),
-            // Handy-Fenster gehört im Dock/Panel zum Handy-Spiegel-Symbol
+            // Handy-Fenster gehört im Dock/Panel zum Device-Connect-Symbol
             ("SDL_APP_ID", APP_ID),
         ];
         if use_x11 && xwayland {
