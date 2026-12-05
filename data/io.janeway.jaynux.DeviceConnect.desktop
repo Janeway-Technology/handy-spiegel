@@ -11,4 +11,4 @@ Icon=preferences-kde-connect
 Terminal=false
 Categories=Utility;
 Keywords=Device Connect;Handy-Spiegel;Spiegel;scrcpy;Android;Samsung;Handy;Spiegeln;Screen;Mirror;
-StartupWMClass=io.janeway.HandySpiegel
+StartupWMClass=io.janeway.jaynux.DeviceConnect

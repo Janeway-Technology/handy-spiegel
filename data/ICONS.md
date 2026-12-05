@@ -6,4 +6,4 @@ Themes without that name (e.g. Adwaita) get this file via the hicolor fallback.
 
 - Source: KDE Breeze icons, `icons/preferences/32/preferences-kde-connect.svg`
   (https://github.com/KDE/breeze-icons), LGPL-3.0-or-later, see COPYING-ICONS there.
-- `io.janeway.HandySpiegel.svg` is only used in the README, not by the app.
+- `io.janeway.jaynux.DeviceConnect.svg` is only used in the README, not by the app.

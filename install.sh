@@ -10,7 +10,7 @@ ICONS="$HOME/.local/share/icons/hicolor/scalable/apps"
 mkdir -p "$BIN" "$APPS" "$ICONS"
 install -m755 "$SRC" "$BIN/Handy-Spiegel.AppImage"
 [[ -f $DIR/data/preferences-kde-connect.svg ]] && install -m644 "$DIR/data/preferences-kde-connect.svg" "$ICONS/"
-sed "s|^Exec=.*|Exec=$BIN/Handy-Spiegel.AppImage|" "$DIR/data/io.janeway.HandySpiegel.desktop" > "$APPS/io.janeway.HandySpiegel.desktop"
+sed "s|^Exec=.*|Exec=$BIN/Handy-Spiegel.AppImage|" "$DIR/data/io.janeway.jaynux.DeviceConnect.desktop" > "$APPS/io.janeway.jaynux.DeviceConnect.desktop"
 # alte Namen (Handy-Bildschirm / handy-screen) aufräumen
 rm -f "$APPS/io.janeway.HandyScreen.desktop" "$APPS/handy-screen.desktop" "$APPS/handy-screen-tv.desktop" \
       "$BIN/Handy-Bildschirm.AppImage" "$BIN/handy-screen" "$ICONS/io.janeway.HandyScreen.svg"

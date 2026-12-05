@@ -33,7 +33,7 @@ install -m644 "$SC/scrcpy-server" "$SC/LICENSE" "$APPDIR/usr/lib/handy-spiegel/"
 
 PATH="$T:$PATH" DEPLOY_GTK_VERSION=4 "$T/linuxdeploy" --appdir "$APPDIR" \
   --executable target/release/handy-spiegel \
-  --desktop-file data/io.janeway.HandySpiegel.desktop \
+  --desktop-file data/io.janeway.jaynux.DeviceConnect.desktop \
   --icon-file data/preferences-kde-connect.svg \
   --plugin gtk
 
@@ -58,7 +58,7 @@ echo "Fertig: $PWD/Handy-Spiegel-x86_64.AppImage"
 
 # Gleich installieren, damit der Menüeintrag nie auf eine alte Version zeigt
 bash ./install.sh
-grep -q "Exec=$HOME/.local/bin/Handy-Spiegel.AppImage" "$HOME/.local/share/applications/io.janeway.HandySpiegel.desktop" \
+grep -q "Exec=$HOME/.local/bin/Handy-Spiegel.AppImage" "$HOME/.local/share/applications/io.janeway.jaynux.DeviceConnect.desktop" \
   && cmp -s Handy-Spiegel-x86_64.AppImage "$HOME/.local/bin/Handy-Spiegel.AppImage" \
   && echo "✓ Menüeintrag zeigt auf die frisch gebaute Version" \
   || { echo "✗ Installation stimmt nicht mit dem Build überein"; exit 1; }

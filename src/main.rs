@@ -7,7 +7,7 @@ use std::ffi::{OsStr, OsString};
 use std::path::PathBuf;
 use std::rc::Rc;
 
-const APP_ID: &str = "io.janeway.HandySpiegel";
+const APP_ID: &str = "io.janeway.jaynux.DeviceConnect";
 /// Symbol aus dem Icon-Theme, damit es Theme-Wechseln folgt (Fallback: data/preferences-kde-connect.svg).
 const ICON: &str = "preferences-kde-connect";
 const VERSION: &str = env!("CARGO_PKG_VERSION");

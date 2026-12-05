@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<img src="data/io.janeway.HandySpiegel.svg" width="128" alt="Handy-Spiegel Icon">
+<img src="data/io.janeway.jaynux.DeviceConnect.svg" width="128" alt="Handy-Spiegel Icon">
 
 
 **Dein Android-Handy auf dem PC oder Fernseher, mit minimaler Verzögerung.**<br>
